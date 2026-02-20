@@ -1,16 +1,46 @@
-## Hi there 👋
+I enjoy building things on the internet.
 
-<!--
-**erizhm/erizhm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+For more than a decade, I worked behind the scenes growing and optimizing web-based platforms.  
+Over time, curiosity pulled me deeper — from improving systems externally to engineering them from the inside.
 
-Here are some ideas to get you started:
+Now I focus on building full-stack web and mobile applications, turning ideas into functional, structured, and scalable products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 Interests
+
+- System design & scalable architecture  
+- Clean backend structure and RESTful APIs  
+- Product thinking beyond just features  
+- Performance optimization  
+- AI-powered workflows and automation  
+
+---
+
+## 🛠 What I Like Building
+
+- Social platforms (microblogging, matching systems)  
+- Productivity & project management tools  
+- Interactive, data-driven applications  
+- Features that look simple but solve real problems  
+
+---
+
+## 🔍 Currently Exploring
+
+- Writing more maintainable, production-ready code  
+- Improving application structure & best practices  
+- Better state management patterns  
+- Smarter AI integration in everyday apps  
+
+---
+
+## ⚡ Philosophy
+
+> Build with structure.  
+> Think in systems.  
+> Optimize with intention.
+
+---
+
+### 📫 Open to collaboration and full-stack opportunities
